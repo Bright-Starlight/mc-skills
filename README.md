@@ -1,20 +1,17 @@
 # MCP Skills And Setup Notes
 
-This repository stores reusable setup notes and skill artifacts for connecting tools to MCP servers.
+This repository stores reusable skills and setup notes, grouped by tool or integration target.
 
 ## Structure
 
-- `shared/`: product-agnostic notes
-- `codexcli/`: Codex CLI setup and Codex skill artifacts
-- `codexdesktop/`: Codex desktop or IDE usage notes based on local Codex MCP configuration
-- `claudecode/`: Claude Code CLI MCP setup
-- `cursor/`: Cursor MCP setup
+- `PinchTab/`: PinchTab-related skills, setup notes, and MCP integration guides
 
-## Included
+## PinchTab
 
-Current contents focus on PinchTab:
+Current PinchTab contents:
 
-- installing PinchTab
-- retrieving the bearer token
-- configuring MCP clients
-- operating PinchTab for browser automation
+- `PinchTab/shared/`: product-agnostic notes
+- `PinchTab/codexcli/`: Codex CLI setup and Codex skill artifacts
+- `PinchTab/codexdesktop/`: Codex desktop or IDE usage notes based on local Codex MCP configuration
+- `PinchTab/claudecode/`: Claude Code CLI MCP setup
+- `PinchTab/cursor/`: Cursor MCP setup
