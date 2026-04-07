@@ -1,0 +1,4 @@
+interface:
+  display_name: "PinchTab MCP"
+  short_description: "Install PinchTab, configure MCP, and drive browser tasks."
+  default_prompt: "Use this skill when the user needs to install PinchTab, connect it to an MCP client, or operate browser automation through PinchTab."
