@@ -6,6 +6,7 @@ This repository stores reusable setup notes and skill artifacts for connecting t
 
 - `shared/`: product-agnostic notes
 - `codexcli/`: Codex CLI setup and Codex skill artifacts
+- `codexdesktop/`: Codex desktop or IDE usage notes based on local Codex MCP configuration
 - `claudecode/`: Claude Code CLI MCP setup
 - `cursor/`: Cursor MCP setup
 
