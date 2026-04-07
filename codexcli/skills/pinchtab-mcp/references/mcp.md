@@ -43,6 +43,27 @@ Remove the registration:
 codex mcp remove pinchtab
 ```
 
+## Claude Code
+
+Add PinchTab as a stdio MCP server:
+
+```bash
+claude mcp add-json pinchtab "{\"type\":\"stdio\",\"command\":\"pinchtab\",\"args\":[\"mcp\"],\"env\":{\"PINCHTAB_TOKEN\":\"your-token-here\"}}"
+```
+
+Verify:
+
+```bash
+claude mcp get pinchtab
+claude mcp list
+```
+
+Remove:
+
+```bash
+claude mcp remove pinchtab
+```
+
 ## Claude Desktop
 
 ```json

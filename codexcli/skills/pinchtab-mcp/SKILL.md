@@ -1,6 +1,6 @@
 ---
 name: pinchtab-mcp
-description: Use this skill when the user needs to install PinchTab, retrieve or initialize the API token, configure PinchTab as an MCP server for clients such as Codex CLI, Claude Desktop, VS Code, or Cursor, or run browser automation through PinchTab CLI/API/MCP. Covers local setup, Windows-safe guidance, common browser actions, Codex CLI MCP registration, and the default security constraints that often block first-time use.
+description: Use this skill when the user needs to install PinchTab, retrieve or initialize the API token, configure PinchTab as an MCP server for clients such as Codex CLI, Claude Code, VS Code, or Cursor, or run browser automation through PinchTab CLI/API/MCP. Covers local setup, Windows-safe guidance, common browser actions, Codex CLI and Claude Code MCP registration, and the default security constraints that often block first-time use.
 ---
 
 # PinchTab MCP
@@ -27,7 +27,7 @@ PinchTab is a local browser control plane, not a browser extension. The normal o
 Route the request into one of these buckets:
 
 - install/setup: user does not have `pinchtab` working yet
-- MCP config: user wants Claude Desktop, Cursor, VS Code, Codex CLI, or another MCP client to call PinchTab
+- MCP config: user wants Claude Code, Cursor, VS Code, Codex CLI, or another MCP client to call PinchTab
 - browser operation: user wants to navigate, inspect, click, type, export, or debug
 - auth/security: user is blocked by token, `401`, `403`, IDPI, or disabled endpoints
 
