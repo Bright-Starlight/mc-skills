@@ -46,6 +46,7 @@ Read these references as needed:
 - If the user needs the dashboard token, use `pinchtab config token` first, then `pinchtab config path` if they need the backing file.
 - For Codex CLI, prefer `codex mcp add pinchtab --env PINCHTAB_TOKEN=... -- pinchtab mcp` over hand-editing `~/.codex/config.toml`.
 - If a feature returns `403`, check whether the relevant security flag is disabled before troubleshooting anything deeper.
+- If an MCP client reports `connect refused`, `stopping`, or a failed `connect_profile` call, treat it as potentially transient first and re-check server health with auth before concluding the service is down.
 - If page refs such as `e5` stop working after navigation or DOM changes, refresh them with a new snapshot.
 
 ## Quick Responses
@@ -125,6 +126,7 @@ Prefer:
 - `401`: token mismatch; check `PINCHTAB_TOKEN` vs `server.token`
 - `403`: feature disabled by config, often `allowEvaluate`, `allowUpload`, `allowDownload`, or other sensitive endpoint gates
 - connection refused: `pinchtab server` is not running or port is wrong
+- transient stopping/refused state: some clients may hit PinchTab while an instance or profile is restarting; verify `/health` with the bearer token and check `/profiles/default/instance` before declaring a persistent outage
 - ref not found: snapshot refs are stale; run `pinchtab snap -i -c` again
 - cannot browse external sites: IDPI allowlist still only permits local domains
 

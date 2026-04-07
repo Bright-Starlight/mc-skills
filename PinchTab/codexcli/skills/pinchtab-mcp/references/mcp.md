@@ -64,34 +64,14 @@ Remove:
 claude mcp remove pinchtab
 ```
 
-## Claude Desktop
+## Transient failure note
 
-```json
-{
-  "mcpServers": {
-    "pinchtab": {
-      "command": "pinchtab",
-      "args": ["mcp"],
-      "env": {
-        "PINCHTAB_TOKEN": "your-token-here"
-      }
-    }
-  }
-}
-```
+If Claude Code reports `connect refused`, `stopping`, or a failed `connect_profile` call, do not immediately assume the PinchTab server is permanently down.
 
-## Cursor
+Re-check:
 
-```json
-{
-  "mcpServers": {
-    "pinchtab": {
-      "command": "pinchtab",
-      "args": ["mcp"],
-      "env": {
-        "PINCHTAB_TOKEN": "your-token-here"
-      }
-    }
-  }
-}
-```
+- authenticated `GET /health`
+- authenticated `GET /profiles/default/instance`
+- `pinchtab instances`
+
+If health returns `ok` and the default profile instance returns `running`, retry the MCP action. This can happen during a brief instance restart window.
